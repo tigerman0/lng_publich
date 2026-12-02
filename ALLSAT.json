@@ -27,13 +27,13 @@
     "satellite_name": "Nilesat-201-301-and-Eutelsat-7-West-A",
     "degree": "7.0° W",
     "postion": -70,
-    "num_channels": "261130"
+    "num_channels": "261201"
   },
   {
     "satellite_name": "Eutelsat-8-West-B",
     "degree": "8.0° W",
     "postion": -80,
-    "num_channels": "261127"
+    "num_channels": "261201"
   },
   {
     "satellite_name": "Express-AM8",
@@ -171,7 +171,7 @@
     "satellite_name": "Star-One-C4-D2",
     "degree": "70.0° W",
     "postion": -700,
-    "num_channels": "261002"
+    "num_channels": "261201"
   },
   {
     "satellite_name": "Arsat-1",
@@ -639,7 +639,7 @@
     "satellite_name": "Measat-3b-3d",
     "degree": "91.5° E",
     "postion": 915,
-    "num_channels": "261124"
+    "num_channels": "261201"
   },
   {
     "satellite_name": "Yamal-401",
@@ -693,13 +693,13 @@
     "satellite_name": "Apstar-7",
     "degree": "76.5° E",
     "postion": 765,
-    "num_channels": "261128"
+    "num_channels": "261201"
   },
   {
     "satellite_name": "ABS-2-2A",
     "degree": "75.0° E",
     "postion": 750,
-    "num_channels": "261123"
+    "num_channels": "261201"
   },
   {
     "satellite_name": "G-Sat-18",
@@ -783,13 +783,13 @@
     "satellite_name": "TurkmenAlem-MonacoSat",
     "degree": "52.0° E",
     "postion": 520,
-    "num_channels": "261129"
+    "num_channels": "261201"
   },
   {
     "satellite_name": "Belintersat-1",
     "degree": "51.5° E",
     "postion": 515,
-    "num_channels": "261128"
+    "num_channels": "261201"
   },
   {
     "satellite_name": "Turksat-4B",
@@ -837,7 +837,7 @@
     "satellite_name": "Hellas-Sat-3-4",
     "degree": "39.0° E",
     "postion": 390,
-    "num_channels": "261110"
+    "num_channels": "261201"
   },
   {
     "satellite_name": "Paksat-MM1",
@@ -885,7 +885,7 @@
     "satellite_name": "Eshail-1",
     "degree": "25.5° E",
     "postion": 255,
-    "num_channels": "261112"
+    "num_channels": "261201"
   },
   {
     "satellite_name": "Astra-3C",
@@ -909,7 +909,7 @@
     "satellite_name": "Astra-1N-1P",
     "degree": "19.2° E",
     "postion": 192,
-    "num_channels": "261123"
+    "num_channels": "261201"
   },
   {
     "satellite_name": "Amos-17",
