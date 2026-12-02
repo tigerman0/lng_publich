@@ -1,5 +1,5 @@
 {
-  "extraction_date": "2026-12-01 17:02:00",
+  "extraction_date": "2026-12-02 22:25:11",
   "total_satellites": 15,
   "satellites": [
     {
@@ -214,7 +214,7 @@
           "modulation": "QPSK",
           "pls": "",
           "channels": [
-            "<span class=\"__cf_email__\" data-cfemail=\"106775727d7163647562507c697e776371643e737f7d\">[email&#160;protected]</span>"
+            "<span class=\"__cf_email__\" data-cfemail=\"acdbc9cec1cddfd8c9deecc0d5c2cbdfcdd882cfc3c1\">[email&#160;protected]</span>"
           ]
         }
       ]
@@ -224,7 +224,7 @@
       "degree": "7.1° W",
       "num_channels": "260118",
       "full_name": "Nilesat 201/301 & Eutelsat 7 West A at 7.1°W - LyngSat",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-01",
       "total_transponders": 66,
       "transponders": [
         {
@@ -254,9 +254,11 @@
             "Top Zaman",
             "Al Mayadeen Plus",
             "El Khoulasa Cinema",
+            "New Drama",
             "Libya Al-Ahrar TV",
             "Alatwla Drama",
             "Almasirah TV",
+            "New Drama 2",
             "Alatwla Hekayat",
             "Al Basira TV",
             "1 Iraq TV",
@@ -795,10 +797,10 @@
         {
           "frequency": "11727",
           "polarization": "H",
-          "symbol_rate": "3/4",
-          "fec": "30000",
-          "system": "DVB-S2",
-          "modulation": "8PSK",
+          "symbol_rate": "",
+          "fec": "",
+          "system": "",
+          "modulation": "",
           "pls": "",
           "channels": []
         },
@@ -938,10 +940,10 @@
         {
           "frequency": "11881",
           "polarization": "H",
-          "symbol_rate": "3/4",
-          "fec": "30000",
-          "system": "DVB-S2",
-          "modulation": "8PSK",
+          "symbol_rate": "",
+          "fec": "",
+          "system": "",
+          "modulation": "",
           "pls": "",
           "channels": []
         },
@@ -1043,10 +1045,10 @@
         {
           "frequency": "11996",
           "polarization": "H",
-          "symbol_rate": "3/4",
-          "fec": "30000",
-          "system": "DVB-S2",
-          "modulation": "8PSK",
+          "symbol_rate": "",
+          "fec": "",
+          "system": "",
+          "modulation": "",
           "pls": "",
           "channels": []
         },
@@ -1124,10 +1126,10 @@
         {
           "frequency": "12073",
           "polarization": "H",
-          "symbol_rate": "3/4",
-          "fec": "30000",
-          "system": "DVB-S2",
-          "modulation": "8PSK",
+          "symbol_rate": "",
+          "fec": "",
+          "system": "",
+          "modulation": "",
           "pls": "",
           "channels": []
         },
@@ -1412,7 +1414,7 @@
           "modulation": "",
           "pls": "",
           "channels": [
-            "<span class=\"__cf_email__\" data-cfemail=\"027567606f6371766770426e7b6c657163762c616d6f\">[email&#160;protected]</span>"
+            "<span class=\"__cf_email__\" data-cfemail=\"a2d5c7c0cfc3d1d6c7d0e2cedbccc5d1c3d68cc1cdcf\">[email&#160;protected]</span>"
           ]
         }
       ]
@@ -1422,7 +1424,7 @@
       "degree": "8.0° W",
       "num_channels": "260130",
       "full_name": "Eutelsat 8 West B at 8.0°W - LyngSat",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-01",
       "total_transponders": 65,
       "transponders": [
         {
@@ -1931,12 +1933,12 @@
             "ATV",
             "Yemen Documentary Channel",
             "Sheba TV",
-            "Shashat Al-Iraq TV",
             "Al Fallujah TV",
             "Alnahrain TV",
             "Alshabab TV",
             "Om-AlBaneen TV",
             "Sandian TV",
+            "AmharaSat",
             "Halab Today TV"
           ]
         },
@@ -1953,8 +1955,6 @@
             "Kirkuk TV",
             "Bahrain TV",
             "Bahrain International",
-            "Imam Ali TV",
-            "Baghdad Satellite Channel",
             "TRT World",
             "Huda TV",
             "Palestine TV",
@@ -2439,11 +2439,11 @@
             "Red Sea Channel",
             "Kassala TV",
             "Suboro TV",
+            "Alfarqadain",
             "Albawadi TV",
             "Al-Marjaeyoun TV",
             "Falestinona Channel",
             "Ahwazna Satellite Channel",
-            "Alwesam TV",
             "Hebron Sat",
             "Albalad TV"
           ]
@@ -2501,7 +2501,7 @@
           "modulation": "8PSK",
           "pls": "",
           "channels": [
-            "<span class=\"__cf_email__\" data-cfemail=\"017664636c6072756473416d786f667260752f626e6c\">[email&#160;protected]</span>"
+            "<span class=\"__cf_email__\" data-cfemail=\"205745424d4153544552604c594e475341540e434f4d\">[email&#160;protected]</span>"
           ]
         }
       ]
@@ -2511,7 +2511,7 @@
       "degree": "30.0° W",
       "num_channels": "260106",
       "full_name": "Hispasat 30W-5/30W-6 at 30.0°W - LyngSat",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-01",
       "total_transponders": 51,
       "transponders": [
         {
@@ -3116,7 +3116,7 @@
           "modulation": "8PSK",
           "pls": "",
           "channels": [
-            "<span class=\"__cf_email__\" data-cfemail=\"473022252a2634332235072b3e29203426336924282a\">[email&#160;protected]</span>"
+            "<span class=\"__cf_email__\" data-cfemail=\"285f4d4a45495b5c4d5a684451464f5b495c064b4745\">[email&#160;protected]</span>"
           ]
         }
       ]
@@ -3126,7 +3126,7 @@
       "degree": "42.0° E",
       "num_channels": "260124",
       "full_name": "Türksat 3A/4A/5B/6A at 42.0°E - LyngSat",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-01",
       "total_transponders": 109,
       "transponders": [
         {
@@ -4564,7 +4564,7 @@
             "Crystal TV Prime",
             "TRT World",
             "Lumen Christi TV",
-            "<span class=\"__cf_email__\" data-cfemail=\"3443515659554740514674584d5a534755401a575b59\">[email&#160;protected]</span>"
+            "<span class=\"__cf_email__\" data-cfemail=\"bbccded9d6dac8cfdec9fbd7c2d5dcc8dacf95d8d4d6\">[email&#160;protected]</span>"
           ]
         }
       ]
@@ -4574,8 +4574,8 @@
       "degree": "26.0° E",
       "num_channels": "260103",
       "full_name": "Badr 7/8 & Es'hail 2 at 26.0°E - LyngSat",
-      "last_update": "2026-11-30",
-      "total_transponders": 78,
+      "last_update": "2026-12-01",
+      "total_transponders": 79,
       "transponders": [
         {
           "frequency": "4080",
@@ -5015,6 +5015,23 @@
             "Abu Dhabi Sports TV 2",
             "Yas TV",
             "National Geographic Abu Dhabi"
+          ]
+        },
+        {
+          "frequency": "11823",
+          "polarization": "V",
+          "symbol_rate": "3/4",
+          "fec": "30000",
+          "system": "DVB-S2",
+          "modulation": "8PSK",
+          "pls": "",
+          "channels": [
+            "Sharjah TV",
+            "Sharjah Sports",
+            "Sharjah Sports 2",
+            "Sharqiya TV",
+            "Al Wousta TV",
+            "Sharjah Quran TV"
           ]
         },
         {
@@ -5687,13 +5704,7 @@
             "Roda Channel",
             "Fakir wa Ela'ab",
             "Masa Channel",
-            "Ajawid Channel",
-            "Al-Majd Channel",
-            "Al-Majd Kids",
-            "Basma Channel",
-            "Roda Channel",
-            "Fakir wa Ela'ab",
-            "Masa Channel"
+            "Ajawid Channel"
           ]
         },
         {
@@ -5869,7 +5880,7 @@
           "modulation": "8PSK",
           "pls": "",
           "channels": [
-            "<span class=\"__cf_email__\" data-cfemail=\"3f485a5d525e4c4b5a4d7f534651584c5e4b115c5052\">[email&#160;protected]</span>"
+            "<span class=\"__cf_email__\" data-cfemail=\"ea9d8f88878b999e8f98aa8693848d998b9ec4898587\">[email&#160;protected]</span>"
           ]
         }
       ]
@@ -5879,7 +5890,7 @@
       "degree": "25.5° E",
       "num_channels": "251126",
       "full_name": "Es'hail 1 at 25.5°E - LyngSat",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-01",
       "total_transponders": 32,
       "transponders": [
         {
@@ -6164,13 +6175,11 @@
           "frequency": "11640",
           "polarization": "H",
           "symbol_rate": "",
-          "fec": "2140",
-          "system": "DVB-S2",
-          "modulation": "8PSK",
+          "fec": "",
+          "system": "",
+          "modulation": "",
           "pls": "",
-          "channels": [
-            "Alsumaria"
-          ]
+          "channels": []
         },
         {
           "frequency": "11652",
@@ -6259,7 +6268,7 @@
             "Sloog",
             "L'Match",
             "Sisal Loterie Nationale",
-            "<span class=\"__cf_email__\" data-cfemail=\"0572606768647671607745697c6b627664712b666a68\">[email&#160;protected]</span>"
+            "<span class=\"__cf_email__\" data-cfemail=\"4b3c2e29262a383f2e390b2732252c382a3f65282426\">[email&#160;protected]</span>"
           ]
         }
       ]
@@ -6689,7 +6698,7 @@
           "modulation": "8PSK",
           "pls": "",
           "channels": [
-            "<span class=\"__cf_email__\" data-cfemail=\"6f180a0d020e1c1b0a1d2f031601081c0e1b410c0002\">[email&#160;protected]</span>"
+            "<span class=\"__cf_email__\" data-cfemail=\"81f6e4e3ece0f2f5e4f3c1edf8efe6f2e0f5afe2eeec\">[email&#160;protected]</span>"
           ]
         }
       ]
@@ -6707,8 +6716,8 @@
       "satellite_name": "Eutelsat-16A",
       "degree": "16.0° E",
       "num_channels": "260125",
-      "full_name": "Eutelsat 16A at 45.0°W - LyngSat",
-      "last_update": "2026-11-30",
+      "full_name": "Eutelsat 16A at 46.0°W - LyngSat",
+      "last_update": "2026-12-01",
       "total_transponders": 0,
       "transponders": []
     },
@@ -6717,7 +6726,7 @@
       "degree": "13.0° E",
       "num_channels": "260130",
       "full_name": "Hotbird 13F/13G at 13.0°E - LyngSat",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-01",
       "total_transponders": 136,
       "transponders": [
         {
@@ -6791,8 +6800,8 @@
           "pls": "",
           "channels": [
             "Home TV",
-            "Nuta Gold",
-            "Nuta TV",
+            "Music Gold",
+            "Music TV",
             "Power TV"
           ]
         },
@@ -7078,12 +7087,7 @@
             "TNT International Europe",
             "CGTN",
             "TV Rus",
-            "TV Rus +",
-            "Eko TV",
-            "Milady TV",
-            "Natali",
-            "Provence",
-            "Karavan TV"
+            "TV Rus +"
           ]
         },
         {
@@ -8507,7 +8511,7 @@
           "modulation": "8PSK",
           "pls": "",
           "channels": [
-            "<span class=\"__cf_email__\" data-cfemail=\"5522303738342621302715392c3b322634217b363a38\">[email&#160;protected]</span>"
+            "<span class=\"__cf_email__\" data-cfemail=\"b4c3d1d6d9d5c7c0d1c6f4d8cddad3c7d5c09ad7dbd9\">[email&#160;protected]</span>"
           ]
         }
       ]
@@ -8517,7 +8521,7 @@
       "degree": "10.0° E",
       "num_channels": "260129",
       "full_name": "Eutelsat 10B at 10.0°E - LyngSat",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-01",
       "total_transponders": 53,
       "transponders": [
         {
@@ -9134,7 +9138,7 @@
           "pls": "",
           "channels": [
             "Zap Viva Internacional",
-            "<span class=\"__cf_email__\" data-cfemail=\"d7a0b2b5bab6a4a3b2a597bbaeb9b0a4b6a3f9b4b8ba\">[email&#160;protected]</span>"
+            "<span class=\"__cf_email__\" data-cfemail=\"81f6e4e3ece0f2f5e4f3c1edf8efe6f2e0f5afe2eeec\">[email&#160;protected]</span>"
           ]
         }
       ]
@@ -9144,7 +9148,7 @@
       "degree": "9.0° E",
       "num_channels": "260122",
       "full_name": "Eutelsat 9B & Ka-Sat 9A at 9.0°E - LyngSat",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-01",
       "total_transponders": 49,
       "transponders": [
         {
@@ -10061,7 +10065,7 @@
             "Oireachtas TV",
             "RTÉ One +1",
             "RTÉ 2 +1",
-            "<span class=\"__cf_email__\" data-cfemail=\"cbbcaea9a6aab8bfaeb98ba7b2a5acb8aabfe5a8a4a6\">[email&#160;protected]</span>"
+            "<span class=\"__cf_email__\" data-cfemail=\"b0c7d5d2ddd1c3c4d5c2f0dcc9ded7c3d1c49ed3dfdd\">[email&#160;protected]</span>"
           ]
         }
       ]
@@ -11940,7 +11944,7 @@
           "modulation": "",
           "pls": "",
           "channels": [
-            "<span class=\"__cf_email__\" data-cfemail=\"1463717679756760716654786d7a736775603a777b79\">[email&#160;protected]</span>"
+            "<span class=\"__cf_email__\" data-cfemail=\"dcabb9beb1bdafa8b9ae9cb0a5b2bbafbda8f2bfb3b1\">[email&#160;protected]</span>"
           ]
         }
       ]
@@ -11950,7 +11954,7 @@
       "degree": "1.9° E",
       "num_channels": "260108",
       "full_name": "BulgariaSat 1 at 1.9°E - LyngSat",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-01",
       "total_transponders": 14,
       "transponders": [
         {
@@ -12136,7 +12140,7 @@
           "modulation": "8PSK",
           "pls": "",
           "channels": [
-            "<span class=\"__cf_email__\" data-cfemail=\"6d1a080f000c1e19081f2d0114030a1e0c19430e0200\">[email&#160;protected]</span>"
+            "<span class=\"__cf_email__\" data-cfemail=\"96e1f3f4fbf7e5e2f3e4d6faeff8f1e5f7e2b8f5f9fb\">[email&#160;protected]</span>"
           ]
         }
       ]
