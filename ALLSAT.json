@@ -99,7 +99,7 @@
     "satellite_name": "SES-6",
     "degree": "40.5° W",
     "postion": -405,
-    "num_channels": "261211"
+    "num_channels": "261212"
   },
   {
     "satellite_name": "Sky-Brasil-1",
@@ -333,7 +333,7 @@
     "satellite_name": "Galaxy-18",
     "degree": "123.0° W",
     "postion": -1230,
-    "num_channels": "261129"
+    "num_channels": "261212"
   },
   {
     "satellite_name": "Galaxy-30",
@@ -753,7 +753,7 @@
     "satellite_name": "NSS-12",
     "degree": "57.0° E",
     "postion": 570,
-    "num_channels": "261207"
+    "num_channels": "261212"
   },
   {
     "satellite_name": "Express-AT2",
@@ -777,7 +777,7 @@
     "satellite_name": "Al-Yah-1",
     "degree": "52.5° E",
     "postion": 525,
-    "num_channels": "261204"
+    "num_channels": "261212"
   },
   {
     "satellite_name": "TurkmenAlem-MonacoSat",
@@ -807,7 +807,7 @@
     "satellite_name": "Azerspace-1",
     "degree": "46.0° E",
     "postion": 460,
-    "num_channels": "261207"
+    "num_channels": "261212"
   },
   {
     "satellite_name": "Azerspace-2-Intelsat-38",
@@ -825,13 +825,13 @@
     "satellite_name": "Turksat-3A-4A-5B-6A",
     "degree": "42.0° E",
     "postion": 420,
-    "num_channels": "261210"
+    "num_channels": "261212"
   },
   {
     "satellite_name": "Express-AM7",
     "degree": "40.0° E",
     "postion": 400,
-    "num_channels": "261210"
+    "num_channels": "261212"
   },
   {
     "satellite_name": "Hellas-Sat-3-4",
@@ -891,7 +891,7 @@
     "satellite_name": "Astra-3C",
     "degree": "23.5° E",
     "postion": 235,
-    "num_channels": "261211"
+    "num_channels": "261212"
   },
   {
     "satellite_name": "Eutelsat-21B",
@@ -945,13 +945,13 @@
     "satellite_name": "Eutelsat-7C",
     "degree": "7.0° E",
     "postion": 70,
-    "num_channels": "261209"
+    "num_channels": "261212"
   },
   {
     "satellite_name": "Astra-4A-and-SES-5",
     "degree": "4.9° E",
     "postion": 49,
-    "num_channels": "261205"
+    "num_channels": "261212"
   },
   {
     "satellite_name": "Eutelsat-3B-and-Rascom-QAF-1R",
@@ -963,6 +963,6 @@
     "satellite_name": "BulgariaSat-1",
     "degree": "1.9° E",
     "postion": 19,
-    "num_channels": "261121"
+    "num_channels": "261212"
   }
 ]
