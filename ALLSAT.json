@@ -33,7 +33,7 @@
     "satellite_name": "Eutelsat-8-West-B",
     "degree": "8.0° W",
     "postion": -80,
-    "num_channels": "261210"
+    "num_channels": "261213"
   },
   {
     "satellite_name": "Express-AM8",
@@ -99,13 +99,13 @@
     "satellite_name": "SES-6",
     "degree": "40.5° W",
     "postion": -405,
-    "num_channels": "261212"
+    "num_channels": "261213"
   },
   {
     "satellite_name": "Sky-Brasil-1",
     "degree": "43.1° W",
     "postion": -431,
-    "num_channels": "261211"
+    "num_channels": "261213"
   },
   {
     "satellite_name": "Intelsat-14",
@@ -501,13 +501,13 @@
     "satellite_name": "LaoSat-1",
     "degree": "128.5° E",
     "postion": 1285,
-    "num_channels": "261209"
+    "num_channels": "261213"
   },
   {
     "satellite_name": "JCSAT-3A",
     "degree": "128.0° E",
     "postion": 1280,
-    "num_channels": "260809"
+    "num_channels": "261213"
   },
   {
     "satellite_name": "ChinaSat-6D",
@@ -717,7 +717,7 @@
     "satellite_name": "Eutelsat-70B",
     "degree": "70.5° E",
     "postion": 705,
-    "num_channels": "261018"
+    "num_channels": "261213"
   },
   {
     "satellite_name": "Intelsat-20-36",
@@ -783,7 +783,7 @@
     "satellite_name": "TurkmenAlem-MonacoSat",
     "degree": "52.0° E",
     "postion": 520,
-    "num_channels": "261201"
+    "num_channels": "261213"
   },
   {
     "satellite_name": "Belintersat-1",
@@ -807,7 +807,7 @@
     "satellite_name": "Azerspace-1",
     "degree": "46.0° E",
     "postion": 460,
-    "num_channels": "261212"
+    "num_channels": "261213"
   },
   {
     "satellite_name": "Azerspace-2-Intelsat-38",
@@ -837,7 +837,7 @@
     "satellite_name": "Hellas-Sat-3-4",
     "degree": "39.0° E",
     "postion": 390,
-    "num_channels": "261209"
+    "num_channels": "261213"
   },
   {
     "satellite_name": "Paksat-MM1",
