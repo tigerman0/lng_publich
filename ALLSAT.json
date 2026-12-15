@@ -93,13 +93,13 @@
     "satellite_name": "Telstar-11N",
     "degree": "37.6° W",
     "postion": -376,
-    "num_channels": "250826"
+    "num_channels": "261214"
   },
   {
     "satellite_name": "SES-6",
     "degree": "40.5° W",
     "postion": -405,
-    "num_channels": "261213"
+    "num_channels": "261214"
   },
   {
     "satellite_name": "Sky-Brasil-1",
@@ -573,7 +573,7 @@
     "satellite_name": "SES-7-9-and-Merah-Putih",
     "degree": "108.1° E",
     "postion": 1081,
-    "num_channels": "261204"
+    "num_channels": "261214"
   },
   {
     "satellite_name": "AsiaSat-7",
@@ -717,19 +717,25 @@
     "satellite_name": "Eutelsat-70B",
     "degree": "70.5° E",
     "postion": 705,
-    "num_channels": "261213"
+    "num_channels": "261214"
   },
   {
-    "satellite_name": "Intelsat-20-36",
+    "satellite_name": "Intelsat-20",
     "degree": "68.5° E",
     "postion": 685,
     "num_channels": "261211"
   },
   {
+    "satellite_name": "Intelsat-36",
+    "degree": "68.5° E",
+    "postion": 685,
+    "num_channels": "261214"
+  },
+  {
     "satellite_name": "Intelsat-17",
     "degree": "66.0° E",
     "postion": 660,
-    "num_channels": "261210"
+    "num_channels": "261214"
   },
   {
     "satellite_name": "Amos-4",
@@ -849,7 +855,7 @@
     "satellite_name": "Eutelsat-36D-and-Express-AMU1",
     "degree": "36.0° E",
     "postion": 360,
-    "num_channels": "261211"
+    "num_channels": "261214"
   },
   {
     "satellite_name": "Eutelsat-33F",
@@ -897,7 +903,7 @@
     "satellite_name": "Eutelsat-21B",
     "degree": "21.5° E",
     "postion": 215,
-    "num_channels": "261211"
+    "num_channels": "261214"
   },
   {
     "satellite_name": "Arabsat-5C",
