@@ -9,7 +9,7 @@
     "satellite_name": "ABS-3A",
     "degree": "3.0° W",
     "postion": -30,
-    "num_channels": "261122"
+    "num_channels": "261215"
   },
   {
     "satellite_name": "Dror-1",
@@ -27,13 +27,13 @@
     "satellite_name": "Nilesat-201-301-and-Eutelsat-7-West-A",
     "degree": "7.0° W",
     "postion": -70,
-    "num_channels": "261210"
+    "num_channels": "261215"
   },
   {
     "satellite_name": "Eutelsat-8-West-B",
     "degree": "8.0° W",
     "postion": -80,
-    "num_channels": "261213"
+    "num_channels": "261215"
   },
   {
     "satellite_name": "Express-AM8",
@@ -177,7 +177,7 @@
     "satellite_name": "Arsat-1",
     "degree": "71.8° W",
     "postion": -718,
-    "num_channels": "261203"
+    "num_channels": "261215"
   },
   {
     "satellite_name": "Nimiq-5",
@@ -189,7 +189,7 @@
     "satellite_name": "Hispasat-74W-1",
     "degree": "73.9° W",
     "postion": -739,
-    "num_channels": "260926"
+    "num_channels": "261215"
   },
   {
     "satellite_name": "Star-One-C3",
@@ -609,7 +609,7 @@
     "satellite_name": "G-Sat-9",
     "degree": "97.3° E",
     "postion": 973,
-    "num_channels": "260819"
+    "num_channels": "261215"
   },
   {
     "satellite_name": "Express-103",
@@ -727,8 +727,8 @@
   },
   {
     "satellite_name": "Intelsat-36",
-    "degree": "68.5° E",
-    "postion": 685,
+    "degree": "68.0° E",
+    "postion": 680,
     "num_channels": "261214"
   },
   {
@@ -837,7 +837,7 @@
     "satellite_name": "Express-AM7",
     "degree": "40.0° E",
     "postion": 400,
-    "num_channels": "261212"
+    "num_channels": "261215"
   },
   {
     "satellite_name": "Hellas-Sat-3-4",
@@ -849,7 +849,7 @@
     "satellite_name": "Paksat-MM1",
     "degree": "38.2° E",
     "postion": 382,
-    "num_channels": "261209"
+    "num_channels": "261215"
   },
   {
     "satellite_name": "Eutelsat-36D-and-Express-AMU1",
