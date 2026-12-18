@@ -33,7 +33,7 @@
     "satellite_name": "Eutelsat-8-West-B",
     "degree": "8.0° W",
     "postion": -80,
-    "num_channels": "261215"
+    "num_channels": "261216"
   },
   {
     "satellite_name": "Express-AM8",
@@ -525,7 +525,7 @@
     "satellite_name": "AsiaSat-9",
     "degree": "122.0° E",
     "postion": 1220,
-    "num_channels": "261121"
+    "num_channels": "261216"
   },
   {
     "satellite_name": "AsiaSat-6-Thaicom-7",
@@ -609,7 +609,7 @@
     "satellite_name": "G-Sat-9",
     "degree": "97.3° E",
     "postion": 973,
-    "num_channels": "261215"
+    "num_channels": "261216"
   },
   {
     "satellite_name": "Express-103",
@@ -639,7 +639,7 @@
     "satellite_name": "Measat-3b-3d",
     "degree": "91.5° E",
     "postion": 915,
-    "num_channels": "261210"
+    "num_channels": "261216"
   },
   {
     "satellite_name": "Yamal-401",
@@ -651,7 +651,7 @@
     "satellite_name": "ST-2",
     "degree": "88.0° E",
     "postion": 880,
-    "num_channels": "261210"
+    "num_channels": "261216"
   },
   {
     "satellite_name": "ChinaSat-12",
@@ -693,7 +693,7 @@
     "satellite_name": "Apstar-7",
     "degree": "76.5° E",
     "postion": 765,
-    "num_channels": "261210"
+    "num_channels": "261216"
   },
   {
     "satellite_name": "ABS-2-2A",
@@ -723,12 +723,12 @@
     "satellite_name": "Intelsat-20",
     "degree": "68.5° E",
     "postion": 685,
-    "num_channels": "261211"
+    "num_channels": "261216"
   },
   {
     "satellite_name": "Intelsat-36",
-    "degree": "68.0° E",
-    "postion": 680,
+    "degree": "67.5° E",
+    "postion": 675,
     "num_channels": "261214"
   },
   {
@@ -759,7 +759,7 @@
     "satellite_name": "NSS-12",
     "degree": "57.0° E",
     "postion": 570,
-    "num_channels": "261212"
+    "num_channels": "261216"
   },
   {
     "satellite_name": "Express-AT2",
@@ -813,7 +813,7 @@
     "satellite_name": "Azerspace-1",
     "degree": "46.0° E",
     "postion": 460,
-    "num_channels": "261213"
+    "num_channels": "261216"
   },
   {
     "satellite_name": "Azerspace-2-Intelsat-38",
@@ -915,7 +915,7 @@
     "satellite_name": "Astra-1N-1P",
     "degree": "19.2° E",
     "postion": 192,
-    "num_channels": "261205"
+    "num_channels": "261216"
   },
   {
     "satellite_name": "Amos-17",
@@ -927,7 +927,7 @@
     "satellite_name": "Eutelsat-16D",
     "degree": "16.0° E",
     "postion": 160,
-    "num_channels": "261205"
+    "num_channels": "261216"
   },
   {
     "satellite_name": "Hotbird-13F-13G",
