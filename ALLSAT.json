@@ -3,13 +3,13 @@
     "satellite_name": "Thor-5-6-7-and-Intelsat-10-02",
     "degree": "0.8° W",
     "postion": -8,
-    "num_channels": "261209"
+    "num_channels": "261219"
   },
   {
     "satellite_name": "ABS-3A",
     "degree": "3.0° W",
     "postion": -30,
-    "num_channels": "261215"
+    "num_channels": "261219"
   },
   {
     "satellite_name": "Dror-1",
@@ -21,7 +21,7 @@
     "satellite_name": "Eutelsat-5-West-B",
     "degree": "5.0° W",
     "postion": -50,
-    "num_channels": "261118"
+    "num_channels": "261219"
   },
   {
     "satellite_name": "Nilesat-201-301-and-Eutelsat-7-West-A",
@@ -663,7 +663,7 @@
     "satellite_name": "KazSat-2",
     "degree": "86.5° E",
     "postion": 865,
-    "num_channels": "261018"
+    "num_channels": "261219"
   },
   {
     "satellite_name": "G-Sat-10-24-30",
@@ -723,12 +723,12 @@
     "satellite_name": "Intelsat-20",
     "degree": "68.5° E",
     "postion": 685,
-    "num_channels": "261218"
+    "num_channels": "261219"
   },
   {
     "satellite_name": "Intelsat-36",
-    "degree": "66.5° E",
-    "postion": 665,
+    "degree": "66.0° E",
+    "postion": 660,
     "num_channels": "261214"
   },
   {
@@ -795,7 +795,7 @@
     "satellite_name": "Belintersat-1",
     "degree": "51.5° E",
     "postion": 515,
-    "num_channels": "261218"
+    "num_channels": "261219"
   },
   {
     "satellite_name": "Turksat-4B",
