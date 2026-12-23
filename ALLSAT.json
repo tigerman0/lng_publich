@@ -33,7 +33,7 @@
     "satellite_name": "Eutelsat-8-West-B",
     "degree": "8.0° W",
     "postion": -80,
-    "num_channels": "261216"
+    "num_channels": "261221"
   },
   {
     "satellite_name": "Express-AM8",
@@ -561,7 +561,7 @@
     "satellite_name": "Koreasat-5A",
     "degree": "113.0° E",
     "postion": 1130,
-    "num_channels": "261218"
+    "num_channels": "261221"
   },
   {
     "satellite_name": "BSAT-3C-JCSAT-110R-and-JCSAT-110A-and-BSAT-4A",
@@ -663,7 +663,7 @@
     "satellite_name": "KazSat-2",
     "degree": "86.5° E",
     "postion": 865,
-    "num_channels": "261219"
+    "num_channels": "261221"
   },
   {
     "satellite_name": "G-Sat-10-24-30",
@@ -726,15 +726,15 @@
     "num_channels": "261219"
   },
   {
-    "satellite_name": "Intelsat-36",
+    "satellite_name": "Intelsat-17",
     "degree": "66.0° E",
     "postion": 660,
     "num_channels": "261214"
   },
   {
-    "satellite_name": "Intelsat-17",
-    "degree": "66.0° E",
-    "postion": 660,
+    "satellite_name": "Intelsat-36",
+    "degree": "65.0° E",
+    "postion": 650,
     "num_channels": "261214"
   },
   {
@@ -753,7 +753,7 @@
     "satellite_name": "KazSat-3",
     "degree": "58.5° E",
     "postion": 585,
-    "num_channels": "261110"
+    "num_channels": "261221"
   },
   {
     "satellite_name": "NSS-12",
@@ -765,7 +765,7 @@
     "satellite_name": "Express-AT2",
     "degree": "56.0° E",
     "postion": 560,
-    "num_channels": "261027"
+    "num_channels": "261221"
   },
   {
     "satellite_name": "G-Sat-16-and-Yamal-402",
@@ -855,7 +855,7 @@
     "satellite_name": "Eutelsat-36D-and-Express-AMU1",
     "degree": "36.0° E",
     "postion": 360,
-    "num_channels": "261220"
+    "num_channels": "261221"
   },
   {
     "satellite_name": "Eutelsat-33F",
@@ -951,7 +951,7 @@
     "satellite_name": "Eutelsat-7C",
     "degree": "7.0° E",
     "postion": 70,
-    "num_channels": "261212"
+    "num_channels": "261221"
   },
   {
     "satellite_name": "Astra-4A-and-SES-5",
