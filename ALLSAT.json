@@ -27,13 +27,13 @@
     "satellite_name": "Nilesat-201-301-and-Eutelsat-7-West-A",
     "degree": "7.0° W",
     "postion": -70,
-    "num_channels": "261215"
+    "num_channels": "261222"
   },
   {
     "satellite_name": "Eutelsat-8-West-B",
     "degree": "8.0° W",
     "postion": -80,
-    "num_channels": "261221"
+    "num_channels": "261222"
   },
   {
     "satellite_name": "Express-AM8",
@@ -732,16 +732,16 @@
     "num_channels": "261214"
   },
   {
-    "satellite_name": "Intelsat-36",
-    "degree": "65.0° E",
-    "postion": 650,
-    "num_channels": "261214"
-  },
-  {
     "satellite_name": "Amos-4",
     "degree": "65.0° E",
     "postion": 650,
     "num_channels": "260914"
+  },
+  {
+    "satellite_name": "Intelsat-36",
+    "degree": "64.5° E",
+    "postion": 645,
+    "num_channels": "261214"
   },
   {
     "satellite_name": "Intelsat-39",
@@ -813,13 +813,13 @@
     "satellite_name": "Azerspace-1",
     "degree": "46.0° E",
     "postion": 460,
-    "num_channels": "261218"
+    "num_channels": "261222"
   },
   {
     "satellite_name": "Azerspace-2-Intelsat-38",
     "degree": "45.1° E",
     "postion": 451,
-    "num_channels": "261206"
+    "num_channels": "261222"
   },
   {
     "satellite_name": "NigComSat-1R",
@@ -855,7 +855,7 @@
     "satellite_name": "Eutelsat-36D-and-Express-AMU1",
     "degree": "36.0° E",
     "postion": 360,
-    "num_channels": "261221"
+    "num_channels": "261222"
   },
   {
     "satellite_name": "Eutelsat-33F",
@@ -903,7 +903,7 @@
     "satellite_name": "Eutelsat-21B",
     "degree": "21.5° E",
     "postion": 215,
-    "num_channels": "261214"
+    "num_channels": "261222"
   },
   {
     "satellite_name": "Arabsat-5C",
