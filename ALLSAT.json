@@ -33,7 +33,7 @@
     "satellite_name": "Eutelsat-8-West-B",
     "degree": "8.0° W",
     "postion": -80,
-    "num_channels": "261222"
+    "num_channels": "261223"
   },
   {
     "satellite_name": "Express-AM8",
@@ -165,7 +165,7 @@
     "satellite_name": "SES-10",
     "degree": "67.0° W",
     "postion": -670,
-    "num_channels": "261023"
+    "num_channels": "261223"
   },
   {
     "satellite_name": "Star-One-C4-D2",
@@ -651,7 +651,7 @@
     "satellite_name": "ST-2",
     "degree": "88.0° E",
     "postion": 880,
-    "num_channels": "261216"
+    "num_channels": "261223"
   },
   {
     "satellite_name": "ChinaSat-12",
@@ -663,7 +663,7 @@
     "satellite_name": "KazSat-2",
     "degree": "86.5° E",
     "postion": 865,
-    "num_channels": "261221"
+    "num_channels": "261223"
   },
   {
     "satellite_name": "G-Sat-10-24-30",
@@ -681,7 +681,7 @@
     "satellite_name": "Thaicom-6-8",
     "degree": "78.5° E",
     "postion": 785,
-    "num_channels": "261210"
+    "num_channels": "261223"
   },
   {
     "satellite_name": "Amos-3",
@@ -739,8 +739,8 @@
   },
   {
     "satellite_name": "Intelsat-36",
-    "degree": "64.5° E",
-    "postion": 645,
+    "degree": "64.0° E",
+    "postion": 640,
     "num_channels": "261214"
   },
   {
@@ -759,7 +759,7 @@
     "satellite_name": "NSS-12",
     "degree": "57.0° E",
     "postion": 570,
-    "num_channels": "261220"
+    "num_channels": "261223"
   },
   {
     "satellite_name": "Express-AT2",
@@ -789,13 +789,13 @@
     "satellite_name": "TurkmenAlem-MonacoSat",
     "degree": "52.0° E",
     "postion": 520,
-    "num_channels": "261213"
+    "num_channels": "261223"
   },
   {
     "satellite_name": "Belintersat-1",
     "degree": "51.5° E",
     "postion": 515,
-    "num_channels": "261219"
+    "num_channels": "261223"
   },
   {
     "satellite_name": "Turksat-4B",
@@ -831,7 +831,7 @@
     "satellite_name": "Turksat-3A-4A-5B-6A",
     "degree": "42.0° E",
     "postion": 420,
-    "num_channels": "261212"
+    "num_channels": "261223"
   },
   {
     "satellite_name": "Express-AM7",
@@ -855,7 +855,7 @@
     "satellite_name": "Eutelsat-36D-and-Express-AMU1",
     "degree": "36.0° E",
     "postion": 360,
-    "num_channels": "261222"
+    "num_channels": "261223"
   },
   {
     "satellite_name": "Eutelsat-33F",
@@ -957,7 +957,7 @@
     "satellite_name": "Astra-4A-and-SES-5",
     "degree": "4.9° E",
     "postion": 49,
-    "num_channels": "261220"
+    "num_channels": "261223"
   },
   {
     "satellite_name": "Eutelsat-3B-and-Rascom-QAF-1R",
