@@ -477,7 +477,7 @@
     "satellite_name": "Telstar-18-Vantage",
     "degree": "138.0° E",
     "postion": 1380,
-    "num_channels": "261209"
+    "num_channels": "261224"
   },
   {
     "satellite_name": "Apstar-6C",
@@ -739,8 +739,8 @@
   },
   {
     "satellite_name": "Intelsat-36",
-    "degree": "64.0° E",
-    "postion": 640,
+    "degree": "63.5° E",
+    "postion": 635,
     "num_channels": "261214"
   },
   {
@@ -819,7 +819,7 @@
     "satellite_name": "Azerspace-2-Intelsat-38",
     "degree": "45.1° E",
     "postion": 451,
-    "num_channels": "261222"
+    "num_channels": "261206"
   },
   {
     "satellite_name": "NigComSat-1R",
@@ -855,7 +855,7 @@
     "satellite_name": "Eutelsat-36D-and-Express-AMU1",
     "degree": "36.0° E",
     "postion": 360,
-    "num_channels": "261223"
+    "num_channels": "261224"
   },
   {
     "satellite_name": "Eutelsat-33F",
