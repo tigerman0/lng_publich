@@ -27,13 +27,13 @@
     "satellite_name": "Nilesat-201-301-and-Eutelsat-7-West-A",
     "degree": "7.0° W",
     "postion": -70,
-    "num_channels": "261229"
+    "num_channels": "261231"
   },
   {
     "satellite_name": "Eutelsat-8-West-B",
     "degree": "8.0° W",
     "postion": -80,
-    "num_channels": "261228"
+    "num_channels": "261231"
   },
   {
     "satellite_name": "Express-AM8",
@@ -561,7 +561,7 @@
     "satellite_name": "Koreasat-5A",
     "degree": "113.0° E",
     "postion": 1130,
-    "num_channels": "261221"
+    "num_channels": "261231"
   },
   {
     "satellite_name": "BSAT-3C-JCSAT-110R-and-JCSAT-110A-and-BSAT-4A",
@@ -639,7 +639,7 @@
     "satellite_name": "Measat-3b-3d",
     "degree": "91.5° E",
     "postion": 915,
-    "num_channels": "261220"
+    "num_channels": "261231"
   },
   {
     "satellite_name": "Yamal-401",
@@ -661,8 +661,8 @@
   },
   {
     "satellite_name": "KazSat-2",
-    "degree": "86.5° E",
-    "postion": 865,
+    "degree": "84.0° E",
+    "postion": 840,
     "num_channels": "261223"
   },
   {
@@ -723,7 +723,7 @@
     "satellite_name": "Intelsat-20",
     "degree": "68.5° E",
     "postion": 685,
-    "num_channels": "261226"
+    "num_channels": "261231"
   },
   {
     "satellite_name": "Intelsat-17",
@@ -745,8 +745,8 @@
   },
   {
     "satellite_name": "Intelsat-36",
-    "degree": "61.0° E",
-    "postion": 610,
+    "degree": "60.0° E",
+    "postion": 600,
     "num_channels": "261214"
   },
   {
@@ -783,7 +783,7 @@
     "satellite_name": "Al-Yah-1",
     "degree": "52.5° E",
     "postion": 525,
-    "num_channels": "261212"
+    "num_channels": "261231"
   },
   {
     "satellite_name": "TurkmenAlem-MonacoSat",
@@ -813,7 +813,7 @@
     "satellite_name": "Azerspace-1",
     "degree": "46.0° E",
     "postion": 460,
-    "num_channels": "261222"
+    "num_channels": "261231"
   },
   {
     "satellite_name": "Azerspace-2-Intelsat-38",
@@ -897,7 +897,7 @@
     "satellite_name": "Astra-3C",
     "degree": "23.5° E",
     "postion": 235,
-    "num_channels": "261228"
+    "num_channels": "261231"
   },
   {
     "satellite_name": "Eutelsat-21B",
@@ -915,7 +915,7 @@
     "satellite_name": "Astra-1N-1P",
     "degree": "19.2° E",
     "postion": 192,
-    "num_channels": "261216"
+    "num_channels": "261231"
   },
   {
     "satellite_name": "Amos-17",
@@ -951,7 +951,7 @@
     "satellite_name": "Eutelsat-7C",
     "degree": "7.0° E",
     "postion": 70,
-    "num_channels": "261221"
+    "num_channels": "261231"
   },
   {
     "satellite_name": "Astra-4A-and-SES-5",
@@ -963,7 +963,7 @@
     "satellite_name": "Eutelsat-3B-and-Rascom-QAF-1R",
     "degree": "3.0° E",
     "postion": 30,
-    "num_channels": "261230"
+    "num_channels": "261231"
   },
   {
     "satellite_name": "BulgariaSat-1",
